@@ -1,0 +1,24 @@
+{
+  "name": "finance-card-cruise",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "compositions": "remotion compositions src/index.ts",
+    "render": "remotion render src/index.ts FinanceCardCruise out/FinanceCardCruise.mp4",
+    "render1080": "remotion render src/index.ts FinanceCardCruise1080 out/FinanceCardCruise1080.mp4",
+    "still": "remotion still src/index.ts FinanceCardCruise out/frame.png --frame=100",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.7.2"
+  }
+}

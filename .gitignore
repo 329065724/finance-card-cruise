@@ -1,0 +1,7 @@
+node_modules
+out
+build
+cmp
+*.log
+.DS_Store
+.env
